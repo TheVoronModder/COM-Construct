@@ -1,0 +1,13 @@
+{
+  "version": "0.1.5",
+  "description": {
+    "": "3dp Part Picker: independent COM-Construct native Fusion parts and verified masses."
+  },
+  "editEnabled": true,
+  "id": "6057bb98-4ea8-4e3c-ad8f-d6fa87d472a7",
+  "autodeskProduct": "Fusion360",
+  "supportedOS": "windows|mac",
+  "author": "TheVoronModder",
+  "runOnStartup": true,
+  "type": "addin"
+}
