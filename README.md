@@ -21,7 +21,7 @@ COM-Construct is a native Fusion CAD library built to help 3D printing enthusias
 - Add parts to a build list, adjust quantities and calculate the combined reference mass.
 - Insert available native `.f3d` Fusion archives directly into the active CAD design.
 - Refresh the library from GitHub as new CAD models and verified measurements are published.
-- Dock the Fusion picker on the right or float it, and open it when needed without loading the full catalog at Fusion startup.
+- Dock the Fusion picker on the right or float it, and open it when needed without loading the full catalog at Fusion startup. (Also use it on a second screen!)
 
 The 3DPP Fusion add-in is independent of VoronConstruct360. Both can be installed together. Refreshing the public library does not require a personal GitHub API token.
 
